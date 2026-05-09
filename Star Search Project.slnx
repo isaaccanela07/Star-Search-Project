@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Star Search Project/Star Search Project.vcxproj" Id="15658eb0-f87c-48bc-bcf7-df5b9bc5a854" />
+</Solution>
